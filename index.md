@@ -1,3 +1,5 @@
 ---
-title: Welcome to my blog!
+title: lroyai 
 ---
+
+GitHub Pages exercise :)
